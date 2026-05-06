@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.filterContainer{
+    margin-top: 5%;
+}
+
+.filterList{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 5px solid rgb(161, 225, 226);
+    border-radius: 20px;
+    height: 6vh;
+    width: 80%;
+    margin: 0 auto;
+    background-color: rgb(14, 90, 101);
+}
+
+.filterItem{
+    display: flex;
+    flex-direction: column;
+    width: 15%;
+    height: 50%;
+}
+
+.button{
+    background-color: rgb(14, 90, 101);
+    border: none;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+}

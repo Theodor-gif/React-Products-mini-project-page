@@ -1,0 +1,19 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+    margin-bottom: 5%;
+    small{
+        a{
+            cursor: pointer;
+            text-decoration: none;
+            color: rgb(14, 90, 101);
+        }
+    }
+}

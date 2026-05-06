@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 20vh;
+    background-image: linear-gradient(to left, rgba(105, 105, 144, 0.528), rgb(19, 95, 87));
+    box-shadow: 5px 5px 5px rgba(12, 151, 153, 0.503);
+}
+
+.logoContainer{
+    border: 5px solid rgb(161, 225, 226);
+    border-radius: 50px;
+    height: 80%;
+    width: 15vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    corner-shape: superellipse(0);
+    background-color: rgb(14, 90, 101);
+}
+
+.logo{
+    color: white;
+    font-size: 1.5rem;
+    padding: 10%;
+    a{
+        cursor: pointer;
+        text-decoration: none;
+        color: white;
+    }
+}
+
+.list{
+    border: 2.5px solid rgb(161, 225, 226);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 60vw;
+    height: 40%;
+    background-color: rgba(255, 255, 255, 0.415);
+}
+
+.listItem{
+    list-style: none;
+    font-size: 1.2rem;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    a{
+        color: rgb(14, 90, 101);
+        cursor: pointer;
+        text-decoration: none;
+    }
+    a:hover{
+        color: white;
+        font-size: 1.5rem;
+    }
+}
